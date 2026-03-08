@@ -1,12 +1,6 @@
-# Web App
-streamlit                # For building frontend UI
-
-# Environment Management
-python-dotenv             # Load API keys from .env file
-
-# LangChain & LLM
-LangChain                # Framework for prompt templates, parsers, chains
-             # Mistral LLM Python client (replace with latest if needed)
-
-# Output Parsing
+streamlit
+langchain
+langchain-mistralai
 pydantic
+pypdf
+python-dotenv
